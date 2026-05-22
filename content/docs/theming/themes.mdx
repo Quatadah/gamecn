@@ -1,0 +1,22 @@
+---
+title: Runtime Themes
+description: Compare the five GameCN themes side by side.
+---
+
+Each theme ships as CSS variables for GameCN component anatomy. Components inherit the closest `data-gamecn-theme` attribute, so a full app, a route, or a single preview can switch game UI style without a React provider. The page shell is intentionally unchanged; themes affect the GameCN controls, panels, meters, cards, overlays, and blocks.
+
+- `rpg`: ornate high-fantasy with gold filigree, gemstones, carved frames, and premium MMO controls.
+- `fantasy-parchment`: medieval adventure with parchment, leather, heraldic shields, iron trim, and rivets.
+- `sci-fi`: clean command UI with thin rails, holographic blue panels, precise tabs, and compact telemetry.
+- `cyberpunk`: neon glitch HUD with magenta/cyan cuts, scanlines, black chrome, and dense labels.
+- `horror`: post-apocalyptic survival with rusted metal, hazard tape, torn paper, and distressed edges.
+
+<ThemeGallery />
+
+```tsx
+<main data-gamecn-theme="cyberpunk">
+  <PlayerHud />
+</main>
+```
+
+Use the global docs selector to test GameCN component styles alongside normal light and dark mode.

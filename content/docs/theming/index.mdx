@@ -1,0 +1,22 @@
+---
+title: Theming
+description: Install and switch the GameCN runtime theme system.
+---
+
+The GameCN theme is a runtime component-style system, not a site skin or a color palette. Set `data-gamecn-theme` on `html`, a route, or a component subtree to switch component anatomy: control shapes, bevels, borders, menu focus states, meter tracks, pips, card slots, paper surfaces, HUD rails, and overlay frames. Your app background and shadcn light/dark tokens remain yours.
+
+<InstallCommand name="gamecn-theme" />
+
+```tsx
+export function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" data-gamecn-theme="rpg">
+      <body>{children}</body>
+    </html>
+  )
+}
+```
+
+The built-in theme ids stay stable: `rpg` is ornate high-fantasy, `fantasy-parchment` is medieval adventure, `sci-fi` is clean command UI, `cyberpunk` is neon glitch HUD, and `horror` maps to post-apocalyptic survival UI.
+
+<ComponentDoc name="gamecn-theme" />

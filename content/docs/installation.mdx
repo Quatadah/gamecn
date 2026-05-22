@@ -1,0 +1,31 @@
+---
+title: Installation
+description: Configure the GameCN registry namespace and install components with the shadcn CLI.
+---
+
+Add the GameCN namespace to `components.json`:
+
+```json
+{
+  "registries": {
+    "@gamecn": "https://your-domain.com/r/{name}.json"
+  }
+}
+```
+
+Then install components:
+
+<InstallCommand name="health-bar" />
+
+<InstallCommand name="player-hud" />
+
+For local development, use the direct JSON URLs:
+
+<InstallCommand target="http://localhost:3000/r/health-bar.json" />
+
+## Notes
+
+- GameCN follows the shadcn copy-owned model.
+- Registry source lives under `registry/new-york`.
+- Installable payloads are generated into `public/r` with `npm run registry:build`.
+- Command examples support npm, pnpm, pnpx, bun, and yarn runners.
